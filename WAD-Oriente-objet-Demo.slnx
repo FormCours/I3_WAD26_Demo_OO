@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Demo01.Encapsulation/Demo01.Encapsulation.csproj" />
+  <Project Path="Demo02.ClassesEtProprietes/Demo02.ClassesEtProprietes.csproj" />
+  <Project Path="Encapsulation-Demo/Encapsulation-Demo.csproj" />
+  <Project Path="WAD-Oriente-objet-Demo/WAD-Oriente-objet-Demo.csproj" />
+</Solution>
