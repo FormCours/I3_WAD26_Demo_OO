@@ -21,6 +21,7 @@ public class VoiturePublic
     // convention Csharp 
     // quand une propriété est private un petit underscore devant
     // Ancienne méthode
+    // mais très souvent utilisé dans les projet ancien de un an
     public int _kilometrage;
     public int Kilometrage
     {
