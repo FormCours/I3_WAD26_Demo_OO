@@ -1,3 +1,4 @@
+using Demo02.ClassesEtProprietes.Models;
 using Demo02.ClassesEtProprietes.Steps;
 
 CreerUneClasse.Executer();
