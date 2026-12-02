@@ -46,5 +46,6 @@
   <Project Path="Demo02.ClassesEtProprietes/Demo02.ClassesEtProprietes.csproj" />
   <Project Path="Demo03.Indexeur/Demo03.Indexeur.csproj" />
   <Project Path="Demo04.SurchargeOperateur/Demo04.SurchargeOperateur.csproj" />
+  <Project Path="Demo05.Heritage/Demo05.Heritage.csproj" />
   <Project Path="WAD-Oriente-objet-Demo/WAD-Oriente-objet-Demo.csproj" />
 </Solution>
