@@ -41,6 +41,19 @@
     <Project Path="Exercices/SurchargeOperateurs/EXO-09-Additionner-Deux-Comptes/EXO-09-Additionner-Deux-Comptes.csproj" />
     <Project Path="Exercices/SurchargeOperateurs/EXO-10-Total-Des-Soldes-Positifs/EXO-10-Total-Des-Soldes-Positifs.csproj" />
   </Folder>
+  <Folder Name="/Exercices-Recap/Heritage/">
+    <File Path="Exercices/Heritage/LISEZ-MOI.md" />
+    <Project Path="Exercices/Heritage/EXO-01-Heritage-Simple/EXO-01-Heritage-Simple.csproj" />
+    <Project Path="Exercices/Heritage/EXO-02-Heritage-En-Cascade/EXO-02-Heritage-En-Cascade.csproj" />
+    <Project Path="Exercices/Heritage/EXO-03-Private-Ou-Protected-Set/EXO-03-Private-Ou-Protected-Set.csproj" />
+    <Project Path="Exercices/Heritage/EXO-04-La-Classe-Object/EXO-04-La-Classe-Object.csproj" />
+    <Project Path="Exercices/Heritage/EXO-05-Virtual-Et-Override/EXO-05-Virtual-Et-Override.csproj" />
+    <Project Path="Exercices/Heritage/EXO-06-Redefinir-ToString/EXO-06-Redefinir-ToString.csproj" />
+    <Project Path="Exercices/Heritage/EXO-07-Appeler-La-Version-De-Base/EXO-07-Appeler-La-Version-De-Base.csproj" />
+    <Project Path="Exercices/Heritage/EXO-08-Dissimuler-Avec-New/EXO-08-Dissimuler-Avec-New.csproj" />
+    <Project Path="Exercices/Heritage/EXO-09-Interdire-Avec-Sealed/EXO-09-Interdire-Avec-Sealed.csproj" />
+    <Project Path="Exercices/Heritage/EXO-10-Compte-Courant-Epargne/EXO-10-Compte-Courant-Epargne.csproj" />
+  </Folder>
   <Project Path="Demo/Demo.csproj" Id="907171aa-7f27-415e-8723-0a51f658d7d0" />
   <Project Path="Demo01.Encapsulation/Demo01.Encapsulation.csproj" />
   <Project Path="Demo02.ClassesEtProprietes/Demo02.ClassesEtProprietes.csproj" />
